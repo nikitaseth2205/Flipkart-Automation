@@ -1,0 +1,19 @@
+# Eclipse / IDE
+/.classpath
+/.project
+/.settings/
+
+# Build outputs
+/target/
+/test-output/
+
+# Logs
+*.log
+hs_err_*.log
+replay_*.log
+
+# Reports artifacts (if produced under target/test-output)
+*.png
+*.gif
+*.html
+*.xml
